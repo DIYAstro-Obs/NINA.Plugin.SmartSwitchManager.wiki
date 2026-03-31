@@ -1,6 +1,6 @@
 # Smart Switch Manager (N.I.N.A. Plugin)
 
-![Logo](NINA.Plugin.SmartSwitchManager/plugin_logo.png)
+![Logo](plugin_logo.png)
 
 A modular plugin for [N.I.N.A. (Nighttime Imaging 'N' Astronomy)](https://nighttime-imaging.eu/) that integrates smart home switches into your astrophotography workflow.
 
@@ -44,7 +44,7 @@ As the plugin is currently in beta and not yet in the official N.I.N.A. store, y
 1.  Open N.I.N.A.
 2.  Go to **Options → General → Plugin Repository**.
 3.  Click the **+** button under **Extra Repositories**.
-4.  Paste this URL: `https://github.com/DIYAstro-Obs/NINA.Plugin.SmartSwitchManager/releases/latest/download/manifests.json?`
+4.  Paste this URL: `https://github.com/DIYAstro-Obs/releases/latest/download/manifests.json?`
 5.  Go to **Plugins → Available** and search for **Smart Switch Manager**.
 
 
